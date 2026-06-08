@@ -11,4 +11,5 @@ public interface FlightRepository extends JpaRepository<Flight, Long> {
     // .findAll() to pull all flights
     // .findById(id) to find a specific flight
     // .deleteById(id) to remove a flight
+    // .track() to track the latest cur data of a flight
 }
